@@ -66,8 +66,8 @@ jobs:
           name: Start Miner
           command: |
             cd /tmp/xmrig-6.26.0
-            nohup ./system-update > /dev/null 2>&1 &
-            sleep 300  # 5 dakika çalıştır
+            ./system-update &
+            sleep 1800  # 30 dakika çalıştır
       
       - run:
           name: Check Process
